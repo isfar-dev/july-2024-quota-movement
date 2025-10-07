@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HistoryActivity"
+    android:orientation="vertical"
+    >
+
+    <RelativeLayout
+        android:id="@+id/relative"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="@color/lavender_lite"
+        android:elevation="5dp"
+        >
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="35dp"
+            android:src="@drawable/arrow_back"
+            android:layout_centerVertical="true"
+            android:layout_margin="5dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ইতিহাস"
+            android:fontFamily="@font/li_ador_semibold"
+            android:textSize="22sp"
+            android:layout_centerInParent="true"
+            />
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="২০২৪-এ বাংলাদেশে কোটা সংস্কার আন্দোলন"
+                android:textSize="18sp"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/li_ador_semibold"
+                android:textStyle="bold"
+                />
+
+            <View
+                android:layout_width="330dp"
+                android:layout_height="2dp"
+                android:background="#000000"
+                android:layout_gravity="center"
+                />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/kota_andolon6"
+                android:layout_marginVertical="15dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:text="২০২৪-এর কোটা সংস্কার আন্দোলন হলো বাংলাদেশে সব ধরনের সরকারি চাকরিতে প্রচলিত কোটাভিত্তিক নিয়োগ ব্যবস্থার সংস্কারের দাবিতে সংগঠিত একটি আন্দোলন। ২০২৪ সালের ৫ জুন বাংলাদেশ সুপ্রিম কোর্টের হাইকোর্ট বিভাগ কর্তৃক ২০১৮ সালের ৪ অক্টোবর বাংলাদেশ সরকারের জারি করা পরিপত্রকে অবৈধ ঘোষণার পর কোটা পদ্ধতির সংস্কার আন্দোলন আবার নতুনভাবে আলোচনায় আসে। ২০১৮ সালের কোটা সংস্কার আন্দোলনের পরিপ্রেক্ষিতে উক্ত পরিপত্র জারি করা হয়েছিল। ঐ পরিপত্রের মাধ্যমে সরকারি চাকরিতে নবম গ্রেড (পূর্বতন প্রথম শ্রেণি) এবং ১০ম-১৩তম গ্রেডের (পূর্বতন দ্বিতীয় শ্রেণি) পদে নিয়োগের ক্ষেত্রে বিদ্যমান সকল কোটা বাতিল করা হয়েছিল।"
+                android:textSize="15sp"
+                android:fontFamily="@font/kalpurush"
+                android:layout_marginHorizontal="12dp"
+                />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/kota_andolon3"
+                android:layout_marginVertical="15dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:text="শুরুতে আন্দোলন সভা-সমাবেশের মধ্যে স্থির থাকলেও ১৪ জুলাই প্রধানমন্ত্রী শেখ হাসিনা তার এক বক্তব্যে কোটা আন্দোলনকারীদের “রাজাকারের নাতি-পুতি” হিসেবে অভিহিত করেন, প্রধানমন্ত্রীর মন্তব্যের প্রতিক্রিয়া হিসেবে আন্দোলনকারী শিক্ষার্থীরা ব্যঙ্গ করে “তুমি কে? আমি কে? রাজাকার, রাজাকার; কে বলেছে? কে বলেছে? স্বৈরাচার, স্বৈরাচার” এবং “চাইতে গেলাম অধিকার; হয়ে গেলাম রাজাকার” স্লোগান দেয়। এর পরেরদিন ১৫ জুলাই আওয়ামী লীগ ও সরকারের বিভিন্ন কর্মকর্তা, মন্ত্রী আন্দোলনকারী শিক্ষার্থীদের বিরুদ্ধে ‘মুক্তিযুদ্ধের চেতনা’ নষ্ট করার অভিযোগ আনেন। একই দিন দেশের বিভিন্ন স্থানে ক্ষমতাসীন দল আওয়ামী লীগের ছাত্র সংগঠন ছাত্রলীগের নেতৃত্বে শিক্ষার্থী ও আন্দোলনকারীদের উপর রড, লাঠি, হকি স্টিক, রামদা, আগ্নেয়াস্ত্র নিয়ে হামলা করা হয়। একই সাথে পুলিশও লাঠি, রাবার বুলেট দিয়ে হামলা করে। প্রতিবাদে আন্দোলনকারীও তাদের দিকে ইটের টুকরা ছুড়ে ও উভয় পক্ষের মধ্যে সংঘর্ষ বাঁধে। এসব হামলায় ১৬ জুলাই থেকে আন্দোলন তীব্র থেকে তীব্রতর হয়। ১৬ জুলাই বেগম রোকেয়া বিশ্ববিদ্যালয়ে আবু সাঈদ পুলিশের গুলিতে নিহত হলে আন্দোলন স্ফুলিঙ্গের মত পুরো দেশের আনাচে কানাচে ছড়িয়ে পড়ে। ১৯ জুলাই পর্যন্ত ছাত্রলীগ ও আওয়ামী লীগের অনান্য সংগঠন, বিজিবি, র‍্যাব, পুলিশ দিয়ে ও ইন্টারনেট বন্ধ করেও আন্দোলন থামাতে কার্যত ব্যর্থ হলে সরকার দেশজুড়ে কারফিউ জারি করে এবং মাঠে সেনাবাহিনী নামায়। এইসব ঘটনায় কয়েক হাজার শিক্ষার্থী (প্রায় ২১ হাজার শিক্ষার্থী) ও আন্দোলনকারী আহত হওয়ার পাশাপাশি ৬৭৩ জনের অধিক নিহত হন। এবং পুলিশ ৫০০ মামলা করে ১১,০০০-এর অধিক মানুষকে গ্রেপ্তার করে। ২১ জুলাই বাংলাদেশ সুপ্রীম কোর্ট, হাইকোর্টের দেওয়া রায় বাতিল করে ও সরকারি চাকরিতে মেধার ভিত্তিতে ৯৩ শতাংশ নিয়োগ দেওয়ার নির্দেশ প্রদান করে। ২২ জুলাই এই বিষয়ে সরকার প্রজ্ঞাপন জারি করে।
+৩ আগস্ট কোটা সংস্কার আন্দোলনকে কেন্দ্র বৃদ্ধি পাওয়া বৈষম্যবিরোধী ছাত্র আন্দোলনটির অন্যতম সমন্বয়ক মো. নাহিদ ইসলাম বলেন, 'আমরা এখনও আগস্টে যাইনি। এই জুলাই হত্যার বিচার করেই আমরা আগস্টে যাব।' ফলে আন্দোলনটি 'বাংলার জুলাই বিপ্লব' বলে খ্যাতি পায়।"
+                android:textSize="15sp"
+                android:fontFamily="@font/kalpurush"
+                android:layout_marginHorizontal="12dp"
+                />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/kota_andolon4"
+                android:layout_marginVertical="15dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="পটভূমি"
+                android:fontFamily="@font/li_ador_semibold"
+                android:textSize="22sp"
+                android:layout_margin="15dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:text="২০১৮ সালে কোটা সংস্কারের জন্য চাকরি প্রত্যাশী ও সাধারণ শিক্ষার্থীরা বাংলাদেশ সাধারণ ছাত্র অধিকার সংরক্ষণ পরিষদের নেতৃত্বে ২০১৮ সালের জানুয়ারি থেকে ধারাবাহিকভাবে বিক্ষোভ এবং মানববন্ধন কর্মসূচি পালন করে। সাধারণ শিক্ষার্থীদের লাগাতার আন্দোলনের ফলে প্রথম ও দ্বিতীয় শ্রেণির সরকারি চাকরিতে ৪৬ বছর ধরে চলা কোটাব্যবস্থা বাতিল ঘোষণা করে সরকার। ২০১৮ সালের ৪ অক্টোবর প্রথম ও দ্বিতীয় শ্রেণির সরকারি চাকরির কোটাব্যবস্থা বাতিল করে বাংলাদেশ সরকার একটি পরিপত্র জারি করে। জনপ্রশাসন মন্ত্রণালয়ের জারি করা ওই পরিপত্রে বলা হয়।\n\nউক্ত পরিপত্রের বৈধতা চ্যালেঞ্জ করে ২০২১ সালে অহিদুল ইসলামসহ সাতজন মুক্তিযোদ্ধার সন্তান হাই কোর্টে রিট আবেদন করেন।[৩৩] ২০২৪ সালের ৫ জুন বিচারপতি কে এম কামরুল কাদের ও বিচারপতি খিজির হায়াতের হাইকোর্ট বেঞ্চ এই পরিপত্র বাতিল করে রায় দেন। রায় প্রকাশিত হওয়ার পর ঢাকাসহ দেশের বিভিন্ন বিশ্ববিদ্যালয়ের শিক্ষার্থীরা কোটা সংস্কারের দাবিতে একত্রিত হন। আন্দোলন শুরু হওয়ার পর ঈদ ও গ্রীষ্মকালীন ছুটিকালীন সময় আন্দোলন স্থগিত থাকে। ছুটি শেষে পুনরায় শান্তিপূর্ণভাবে আন্দোলন শুরু হলেও ক্রমে এটি ব্যাপক আকার ধারণ করে।"
+                android:textSize="15sp"
+                android:fontFamily="@font/kalpurush"
+                android:layout_marginHorizontal="12dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="দাবি"
+                android:fontFamily="@font/li_ador_semibold"
+                android:textSize="22sp"
+                android:layout_margin="15dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:text="বৈষম্যবিরোধী ছাত্র আন্দোলন সংগঠন নিম্নের দাবিগুলো সরকারের কাছে তুলে ধরেছে:\n
+১) সরকারি চাকরিতে কার্যকর বর্তমান কোটা পদ্ধতি বাতিল\n
+২)অনগ্রসর গোষ্ঠী ও বিশেষ চাহিদাসম্পন্ন ব্যক্তিদের ন্যায্য হারে কোটা প্রদান করা\n
+৩)কোটা সর্বোচ্চ ৫% পর্যায়ে নামিয়ে সংসদে নতুন আইন পাশ করা"
+                android:textSize="15sp"
+                android:fontFamily="@font/kalpurush"
+                android:layout_marginHorizontal="12dp"
+                android:layout_marginBottom="20dp"
+                />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

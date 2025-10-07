@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity"
+    tools:openDrawer="start">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+    <!--======================= TOOLBAR START ====================-->
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:elevation="10dp"
+                app:title="@string/app_name"
+                app:titleCentered="true"
+                app:titleTextColor="#000000"
+                app:navigationIcon="@drawable/baseline_menu"
+                app:navigationIconTint="@color/black"
+                app:menu="@menu/toolbar_menu"
+                android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+                app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+                android:tag="MAIN"
+                />
+        </com.google.android.material.appbar.AppBarLayout>
+    <!--======================= TOOLBAR END ====================-->
+
+
+
+    <!--======================= MAIN DESIGN start =================-->
+
+
+        <FrameLayout
+            android:id="@+id/frameLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="60dp"
+            />
+
+
+    <!--======================= MAIN DESIGN END ===================-->
+
+
+
+        <!--==================== BOTTOM NAVIGATION START ===================-->
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottomNavigation"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bottom_background"
+            android:elevation="2dp"
+            app:itemIconSize="28dp"
+            app:itemIconTint="@drawable/item_selector"
+            app:itemRippleColor="@android:color/transparent"
+            app:labelVisibilityMode="unlabeled"
+            app:menu="@menu/bottom_menu"
+            />
+        <!--==================== BOTTOM NAVIGATION END ===================-->
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+<!--==================== NAVIGATION VIEW END ===================-->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/nav_header"
+        app:itemIconTint="@color/lavender"
+        app:itemTextColor="@color/lavender"
+        app:menu="@menu/nav_menu" />
+<!--==================== NAVIGATION VIEW END ===================-->
+
+</androidx.drawerlayout.widget.DrawerLayout>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".JulyActivity"
+    android:orientation="vertical"
+    >
+
+    <RelativeLayout
+        android:id="@+id/relative"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="@color/lavender_lite"
+        android:elevation="5dp"
+        >
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="35dp"
+            android:src="@drawable/arrow_back"
+            android:layout_centerVertical="true"
+            android:layout_margin="5dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="রক্তাক্ত জুলাই"
+            android:fontFamily="@font/li_ador_semibold"
+            android:textSize="22sp"
+            android:layout_centerInParent="true"
+            />
+
+    </RelativeLayout>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="৫ জুন - ৯ জুলাই"
+        android:fontFamily="@font/li_ador_semibold"
+        android:textSize="22sp"
+        android:layout_margin="15dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:text="৫ জুন হাইকোর্ট ২০১৮ সালে সরকারের কোটা বাতিলের সিদ্ধান্তকে অবৈধ ঘোষণা করে রায় দেয়। ৬ জুন আদালতের রায়ের প্রতিবাদে ও কোটা বাতিলের দাবিতে দেশের বিভিন্ন স্থানে শিক্ষার্থী ও চাকরিপ্রত্যাশীরা বিক্ষোভ করে। ৯ জুন হাইকোর্টের রায় স্থগিত চেয়ে রাষ্ট্রপক্ষ আবেদন করে। ১০ জুন আন্দোলনকারীরা দাবি মেনে সরকারকে ৩০ জুন পর্যন্ত সময় বেঁধে দেয় ও ঈদুল আযহার কারণে আন্দোলনে বিরতি ঘোষণা করে। ৩০ জুন রাজশাহী বিশ্ববিদ্যালয়ের শিক্ষার্থীরা কোটা পুনর্বহালের প্রতিবাদে মানববন্ধন করে। ১ জুলাই ঢাকা বিশ্ববিদ্যালয়ের শিক্ষার্থীরা বিক্ষোভ করে ও তিনদিনের কর্মসূচি ঘোষণা করে। এদিন জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থীরা ঢাকা-আরিচা মহাসড়ক অবরোধ করে। ২ থেকে ৬ জুলাই দেশের বিভিন্ন স্থানে বিভিন্ন প্রতিষ্ঠানের শিক্ষার্থীরা বিক্ষোভ, মানববন্ধন, মহাসড়ক অবরোধ ইত্যাদি কর্মসূচি পালন করে। ৭ জুলাই শিক্ষার্থীরা ‘বাংলা ব্লকেড’-এর ডাক দেয় যার আওতায় শিক্ষার্থীরা বিক্ষোভ সমাবেশ, মিছিল, মহাসড়ক অবরোধ ইত্যাদি কর্মসূচি পালন করে। ৮ ও ৯ জুলাই একই রকম কর্মসূচি পালন করা হয়।"
+        android:textSize="15sp"
+        android:fontFamily="@font/kalpurush"
+        android:layout_marginHorizontal="12dp"
+        />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/kota_andolon1"
+        android:layout_marginVertical="15dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="১০ জুলাই"
+        android:fontFamily="@font/li_ador_semibold"
+        android:textSize="22sp"
+        android:layout_margin="15dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:text="এই দিন ঢাকা বিশ্ববিদ্যালয়ের শিক্ষার্থীরা কেন্দ্রীয় গ্রন্থাগারের সামনে জড়ো হয়ে শাহবাগে গিয়ে স্থানটি অবরোধ করে। আইনশৃঙ্খলা বাহিনীর সদস্যরা শিক্ষার্থীদের সামনে ব্যারিকেড দিয়ে অবস্থান করে। দুপুরে জানা যায় কোটাব্যবস্থা বাতিল করে হাইকোর্টের দেয়া রায়ে চার সপ্তাহ স্থিতাবস্থা দেওয়া হয়েছে। প্রধান বিচারপতি শিক্ষার্থীদের ফিরে যাওয়ার অনুরোধ করেন। ঢাকার বিভিন্ন স্থানে অবরোধের কারণে ঢাকার পরিবহন ব্যবস্থা স্থিমিত হয়ে আসে। দূরপাল্লার বাসগুলো আন্দোলনের কারণে বন্ধ হয়ে যায়।"
+        android:textSize="15sp"
+        android:fontFamily="@font/kalpurush"
+        android:layout_marginHorizontal="12dp"
+        />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/kota_andolon2"
+        android:layout_marginVertical="15dp"
+        />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="১১ জুলাই"
+        android:fontFamily="@font/li_ador_semibold"
+        android:textSize="22sp"
+        android:layout_margin="15dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:text="বিকেল ৩টা থেকে শাহবাগ অবরোধের কথা থাকলেও বৃষ্টির ফলে শিক্ষার্থীরা শাহবাগে যাওয়ার পথে পুলিশের বাধাকে অতিক্রম করে ৪:৩০ টায় শুরু করে। ঢাকা কলেজের শিক্ষার্থীরা পুলিশি বাধার ফলে পিছিয়ে যায় এবং ঢাকা বিশ্ববিদ্যালয়ের শিক্ষার্থীদের সাথে শাহবাগে জগন্নাথ বিশ্ববিদ্যালয়ের শিক্ষার্থীরা যোগ দেয়। শাহবাগ ছাড়া ঢাকার অন্যান্য স্থানগুলো আন্দোলনের প্রভাবমুক্ত ছিল। রাত ৯টায় শিক্ষার্থীরা আন্দোলন শেষ করে তাদের উপর পুলিশি হামলার প্রতিবাদে ১২ জুলাইয়ে বিক্ষোভ মিছিল ও সমাবেশের ঘোষণা দেয়।
+এ দিন কুমিল্লা বিশ্ববিদ্যালয়ের শিক্ষার্থীদের উপর পুলিশ হামলা করে।"
+        android:textSize="15sp"
+        android:fontFamily="@font/kalpurush"
+        android:layout_marginHorizontal="12dp"
+        />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/kota_andolon5"
+        android:layout_marginVertical="15dp"
+        />
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="১২ জুলাই"
+        android:fontFamily="@font/li_ador_semibold"
+        android:textSize="22sp"
+        android:layout_margin="15dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:text="এই দিন বিকেল ৫টায় শিক্ষার্থীরা প্রশাসনের সতর্কবাণী উপেক্ষা করে শাহবাগে জড়ো হয়ে অবরোধ করে।
+এই দিনে কুমিল্লা ভিক্টোরিয়া কলেজে শিক্ষার্থীরা আন্দোলন করতে থাকলে ছাত্রলীগের একদল কর্মী আক্রমণ করে। এ সময় সে অবস্থায় ভিডিও করায় কলেজের এক শিক্ষার্থীকে তুলে হলে নিয়ে বেধড়ক মারধর করে ছাত্রলীগের কর্মীরা।
+বিকেল ৫টার দিকে রাজশাহী বিশ্ববিদ্যালয়ের স্টেশন বাজারসংলগ্ন ঢাকা-রাজশাহী রেললাইন অবরোধ শুরু করেন আন্দোলনকারীরা। এতে সারা দেশের সঙ্গে রাজশাহীর রেল যোগাযোগ বিচ্ছিন্ন হয়ে যায়।"
+        android:textSize="15sp"
+        android:fontFamily="@font/kalpurush"
+        android:layout_marginHorizontal="12dp"
+        />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/kota_andolon4"
+        android:layout_marginVertical="15dp"
+        android:layout_marginBottom="10dp"
+        />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
